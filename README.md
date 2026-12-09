@@ -67,25 +67,16 @@ Neue Modelle lassen sich durch Kopieren einer Zeile ergänzen – Filter, Sortie
 - Five Ten, UnParallel und Simond konnten nicht direkt beim Hersteller geprüft werden (siehe Hinweise in den jeweiligen Sektionen).
 - Stand der Daten: November 2026.
 
-## Changelog
+## Versionen
 
-### 11/2026
-Sortiment, Verschluss und Gummi aller Marken gegen die Herstellerkataloge geprüft (La Sportiva USA, Scarpa, Tenaya, Mad Rock, Black Diamond: Shop-Produktdaten; Boreal: Shop-API; Red Chili: Produktdatenblätter; Ocún, evolv: Katalogseiten; Pressemitteilungen von La Sportiva, Edelrid und Ocún).
-
-- **Neue Marken:** Black Diamond (6 Modelle), Simond (3 Modelle)
-- **Neu/überarbeitet 2026:** Scarpa Blackbird, Furia Air · Tenaya Aruma · evolv Zenist · Mad Rock Villain, Remora Pro · Red Chili Voltage 3, Magnet Lace · Ocún Jett · La Sportiva Skwama Lite, HyperEZ
-- **Angekündigt:** La Sportiva Solution / Solution Comp (Frühjahr 2027)
-- **Ergänzt:** u. a. La Sportiva Kubo, Mandala, Mantra · Scarpa Chimera, Vapor S, Reflex VS · evolv Phantom Pro LV, Rave, Yosemite Bum LV · Mad Rock Drone 2, D2.ONE, Shark 3, Talaria, RedLine Strap · Boreal Synergy 2.0, Indo, Ballet · Ocún Sigma, Iris, Jett Crack · Red Chili Voltage Lace/X, Magnet, Ventic Air, Sausalito
-- **Entfernt (nicht mehr im Herstellerkatalog bzw. nicht belegbar):** La Sportiva Aragon · Scarpa Furia S, Maestro · evolv Oracle, Agro, Defy · Mad Rock Haywire, Drifter, Flash 2.0 (Shark 2.0/Drone HV → Nachfolger) · Boreal Diabolo, Kintaro · Ocún Oxi · Red Chili Atomyc 2, Amp (Voltage 2 → Voltage 3)
-- **Korrigiert:** u. a. La Sportiva Genius (Schnürung), Solution (1 Klettriemen), Finale (XS Edge), Skwama Lite (FriXion Black), HyperEZ (FriXion XF 2.0) · Mad Rock Phoenix (Leder-Schnürschuh, kein Aggressiv-Klett), Rover (Einsteiger), Drone CS (Xtreme Friction) · Red Chili Mystix (Schnürung), Fusion/Charger (RX-1), Spirit (3 Klettriemen), Sensor (aggressiv) · Boreal Crux (technischer Allrounder statt Einsteiger) · UnParallel Newtro VCS (steif & aggressiv)
-- **Fußnoten bereinigt:** nicht belegbare Modellnamen entfernt (u. a. Mad Rock Lyra/Agama/M5/Weaver, Boreal Marduk, Red Chili Matador, evolv Supra/Eldo)
-
+Jede Version steht mit ihren Änderungen in [CHANGELOG.md](CHANGELOG.md) ([Semantic Versioning](https://semver.org/lang/de/)). Ein Merge auf `main` mit neuer Version im Changelog erzeugt automatisch einen Git-Tag und ein GitHub-Release (`.github/workflows/release.yml`).
 
 ## Projektstruktur
 
 ```
 kletterschuh-navigator/
 ├── index.html    # Die komplette App (HTML + CSS + JS)
+├── CHANGELOG.md  # Versionen und Änderungen
 └── README.md     # Diese Datei
 ```
 
